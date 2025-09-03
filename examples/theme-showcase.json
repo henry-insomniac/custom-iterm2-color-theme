@@ -1,0 +1,96 @@
+{
+  "themes": [
+    {
+      "name": "🌌 星空漫游",
+      "description": "深邃的太空背景配上绚烂的星云色彩，适合夜间编程的宇宙主题",
+      "style": "科幻宇宙",
+      "colors": {
+        "primary": "#6c5ce7",
+        "accent": "#ff6b9d",
+        "background": "#0f0f23"
+      }
+    },
+    {
+      "name": "🍃 抹茶森林",
+      "description": "温暖的森林绿调配上樱花粉点缀，营造舒缓的自然编程环境",
+      "style": "自然清新",
+      "colors": {
+        "primary": "#7cb342",
+        "accent": "#ff8a80",
+        "background": "#1a2b1a"
+      }
+    },
+    {
+      "name": "🌃 赛博朋克",
+      "description": "高对比度的霓虹色彩，呈现未来感的数字世界美学",
+      "style": "科技未来",
+      "colors": {
+        "primary": "#00f5ff",
+        "accent": "#ff006e",
+        "background": "#0d0208"
+      }
+    },
+    {
+      "name": "🌊 深海探索",
+      "description": "深邃的海洋蓝配上珊瑚色点缀，模拟深海探索的神秘氛围",
+      "style": "海洋神秘",
+      "colors": {
+        "primary": "#3742fa",
+        "accent": "#ff4757",
+        "background": "#001122"
+      }
+    },
+    {
+      "name": "🌸 樱花夜想",
+      "description": "柔和的粉色调配上夜色背景，营造浪漫的日式美学",
+      "style": "浪漫日式",
+      "colors": {
+        "primary": "#ffb3ba",
+        "accent": "#c7ceea",
+        "background": "#1a0f1a"
+      }
+    },
+    {
+      "name": "🔥 烈焰余晖",
+      "description": "炽热的橙红色调，展现夕阳西下的温暖力量感",
+      "style": "热情活力",
+      "colors": {
+        "primary": "#ff4500",
+        "accent": "#f7931e",
+        "background": "#1a0800"
+      }
+    },
+    {
+      "name": "🌙 暮色黄昏",
+      "description": "温柔的紫色暮光配上金黄余晖，适合傍晚时分的编程",
+      "style": "温柔暮光",
+      "colors": {
+        "primary": "#6c5ce7",
+        "accent": "#fdcb6e",
+        "background": "#2d1b26"
+      }
+    },
+    {
+      "name": "❄️ 极地极光",
+      "description": "清冷的极地蓝配上绚烂的极光绿，展现北极的壮美",
+      "style": "清冷壮美",
+      "colors": {
+        "primary": "#4ecdc4",
+        "accent": "#74b9ff",
+        "background": "#0c1427"
+      }
+    }
+  ],
+  "designPhilosophy": {
+    "colorHarmony": "每个主题都经过精心调配，确保颜色之间的和谐统一",
+    "readability": "所有颜色都经过对比度测试，确保代码的可读性",
+    "aesthetic": "融合2024年流行的美学趋势，兼顾功能性与艺术性",
+    "emotional": "每个主题都带有特定的情感色彩，帮助营造不同的编程氛围"
+  },
+  "usage": {
+    "morning": ["❄️ 极地极光", "🍃 抹茶森林"],
+    "afternoon": ["🌊 深海探索", "🔥 烈焰余晖"],
+    "evening": ["🌙 暮色黄昏", "🌸 樱花夜想"],
+    "night": ["🌌 星空漫游", "🌃 赛博朋克"]
+  }
+}
